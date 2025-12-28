@@ -1,0 +1,281 @@
+/* --- Basic Reset & Variables --- */
+:root {
+    --primary-color: #0056b3;     /* Deep Blue */
+    --accent-color: #00a8ff;      /* Bright Blue */
+    --background-color: #f0f4f8;  /* Light Grey-Blue */
+    --text-color: #2c3e50;        /* Dark Slate */
+    --card-bg: #ffffff;           /* White */
+    --error-color: #e74c3c;       /* Red */
+    --success-color: #27ae60;     /* Green */
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --shadow-hover: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+* {
+    box-sizing: border-box;
+}
+/* --- BODY STYLES --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* --- HEADER & NAV --- */
+header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 1rem 2rem;
+    box-shadow: var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+ /* Header Content Layout */
+.header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 { margin: 0; font-size: 1.8rem; letter-spacing: 1px; }
+
+/* Navigation Styles */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: rgba(255, 255, 255, 0.9);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover, nav a.active {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #fff;
+}
+
+/* --- MAIN LAYOUT --- */
+main {
+    flex: 1; /* Pushes footer down */
+    padding: 2rem;
+    max-width: 1100px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.home-main, .contact-main { text-align: center; }
+
+/* --- COMMON ELEMENTS --- */
+.cta-button {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: white;
+    padding: 12px 25px;
+    margin-top: 1.5rem;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: var(--shadow);
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #007bbd;
+    transform: translateY(-2px);
+}
+
+.banner-img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    margin: 2rem 0;
+    object-fit: cover;
+}
+
+/* --- LEAKS PAGE --- */
+.controls {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#searchInput {
+    padding: 12px 20px;
+    width: 100%;
+    max-width: 400px;
+    border: 2px solid #ddd;
+    border-radius: 30px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+#searchInput:focus {
+    border-color: var(--accent-color);
+}
+
+#searchInput:disabled {
+    background-color: #e9ecef;
+    cursor: wait;
+}
+
+/* Cards Grid */
+.leak-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.leak-card {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    border-top: 4px solid var(--primary-color);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.leak-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+}
+
+.leak-card h3 { margin-top: 0; color: var(--primary-color); }
+.leak-card p { margin: 8px 0; font-size: 0.95rem; color: #555; }
+.leak-card strong { color: var(--text-color); }
+
+/* --- PAGINATION --- */
+.pagination {
+    margin-top: 40px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.pagination button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.pagination button:hover:not(:disabled) { background-color: #003d80; }
+.pagination button:disabled { background-color: #ccc; cursor: not-allowed; }
+#currentPageDisplay { font-weight: bold; color: var(--text-color); }
+
+/* --- STATES: LOADING & ERROR --- */
+.loading-spinner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+}
+
+.spinner {
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid var(--accent-color);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation: spin 1s linear infinite;
+    margin-bottom: 15px;
+}
+
+@keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+
+.error-message {
+    background-color: #fee;
+    border: 1px solid var(--error-color);
+    color: var(--error-color);
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    margin: 20px auto;
+    max-width: 500px;
+}
+
+/* Retry Button */
+.retry-button {
+    background-color: var(--error-color);
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    margin-top: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: background-color 0.3s;
+}
+
+.retry-button:hover { background-color: #c0392b; }
+
+/* --- CONTACT PAGE --- */
+.emergency-steps {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    border-left: 6px solid var(--error-color);
+    text-align: left;
+    margin: 30px 0;
+}
+
+.security-step-image {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+.emergency-steps li {
+    margin-bottom: 12px;
+    padding: 10px;
+    background-color: #fff5f5;
+    border-radius: 4px;
+}
+
+/* --- FOOTER --- */
+footer {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: auto;
+}
+
+/* Utility */
+.hidden { display: none !important; }
+
+/* Mobile */
+@media (max-width: 600px) {
+    .header-content { flex-direction: column; gap: 15px; }
+    nav ul { gap: 10px; }
+    .leak-grid { grid-template-columns: 1fr; }
+}

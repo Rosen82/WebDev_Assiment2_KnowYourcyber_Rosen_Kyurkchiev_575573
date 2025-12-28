@@ -1,0 +1,526 @@
+{
+  "results": [
+    {
+      "website": "LinkedIn",
+      "date": "2012-06-05",
+      "description": "Over 6.5 million hashed passwords were leaked.",
+      "affected_accounts": 6500000,
+      "hashing_algorithm": "SHA-1 (unsalted)"
+    },
+    {
+      "website": "Adobe",
+      "date": "2013-10-03",
+      "description": "152 million Adobe accounts were compromised.",
+      "affected_accounts": 152000000,
+      "encryption": "Poorly encrypted passwords"
+    },
+    {
+      "website": "MySpace",
+      "date": "2016-05-31",
+      "description": "Hundreds of millions of accounts were leaked.",
+      "affected_accounts": 360000000,
+      "password_security": "SHA-1 (cracked)"
+    },
+    {
+      "website": "Yahoo",
+      "date": "2013-08-01",
+      "description": "All 3 billion Yahoo accounts were compromised.",
+      "affected_accounts": 3000000000,
+      "data_exposed": [
+        "Usernames",
+        "Passwords",
+        "Security questions"
+      ]
+    },
+    {
+      "website": "Facebook",
+      "date": "2019-04-18",
+      "description": "Millions of Facebook passwords were stored in plaintext.",
+      "affected_accounts": 600000000,
+      "plaintext_passwords": true
+    },
+    {
+      "website": "Twitter",
+      "date": "2018-05-03",
+      "description": "Internal logs stored user passwords in plaintext.",
+      "plaintext_passwords": true,
+      "internal_error": true
+    },
+    {
+      "website": "Equifax",
+      "date": "2017-09-07",
+      "description": "143 million personal records were stolen.",
+      "affected_accounts": 143000000,
+      "data_exposed": [
+        "SSNs",
+        "Credit card numbers",
+        "Driver’s licenses"
+      ]
+    },
+    {
+      "website": "Dropbox",
+      "date": "2012-07-31",
+      "description": "A breach exposed 68 million accounts.",
+      "affected_accounts": 68000000,
+      "hashing_algorithm": "bcrypt"
+    },
+    {
+      "website": "Canva",
+      "date": "2019-05-24",
+      "description": "139 million user accounts were exposed.",
+      "affected_accounts": 139000000,
+      "hashing_algorithm": "bcrypt",
+      "data_exposed": [
+        "Usernames",
+        "Emails",
+        "Passwords"
+      ]
+    },
+    {
+      "website": "Zynga",
+      "date": "2019-09-12",
+      "description": "218 million Words With Friends accounts were leaked.",
+      "affected_accounts": 218000000
+    }
+  ],
+  "count": 10,
+  "page": 0
+}
+
+{
+  "results": [
+    {
+      "website": "Twitch",
+      "date": "2021-10-06",
+      "description": "Twitch source code and user data were leaked.",
+      "data_exposed": [
+        "Source code",
+        "Payout details",
+        "Passwords"
+      ]
+    },
+    {
+      "website": "LinkedIn",
+      "date": "2021-06-22",
+      "description": "700 million LinkedIn user records were exposed.",
+      "affected_accounts": 700000000
+    },
+    {
+      "website": "Neopets",
+      "date": "2022-07-20",
+      "description": "69 million Neopets accounts were stolen.",
+      "affected_accounts": 69000000
+    },
+    {
+      "website": "Evite",
+      "date": "2019-04-15",
+      "description": "100 million Evite accounts were compromised.",
+      "affected_accounts": 100000000
+    },
+    {
+      "website": "T-Mobile",
+      "date": "2021-08-17",
+      "description": "Over 40 million T-Mobile customer records were leaked.",
+      "affected_accounts": 40000000,
+      "data_exposed": [
+        "Names",
+        "SSNs",
+        "Driver’s licenses"
+      ]
+    },
+    {
+      "website": "Experian",
+      "date": "2020-08-19",
+      "description": "Millions of South African users' credit data were exposed.",
+      "affected_accounts": 24000000
+    },
+    {
+      "website": "ParkMobile",
+      "date": "2021-04-13",
+      "description": "21 million user records were stolen.",
+      "affected_accounts": 21000000
+    },
+    {
+      "website": "Robinhood",
+      "date": "2021-11-08",
+      "description": "7 million Robinhood accounts were breached.",
+      "affected_accounts": 7000000
+    },
+    {
+      "website": "DoorDash",
+      "date": "2019-09-26",
+      "description": "4.9 million DoorDash users were affected.",
+      "affected_accounts": 4900000
+    },
+    {
+      "website": "Reddit",
+      "date": "2018-06-19",
+      "description": "Account credentials from 2007 and before were leaked.",
+      "data_exposed": [
+        "Emails",
+        "Passwords"
+      ]
+    }
+  ],
+  "count": 10,
+  "page": 1
+}
+
+{
+  "results": [
+    {
+      "website": "Instagram",
+      "date": "2019-03-21",
+      "description": "Millions of Instagram passwords were stored in plaintext.",
+      "plaintext_passwords": true
+    },
+    {
+      "website": "eBay",
+      "date": "2014-05-21",
+      "description": "145 million eBay users' data were compromised.",
+      "affected_accounts": 145000000,
+      "data_exposed": [
+        "Passwords",
+        "Addresses",
+        "Phone numbers"
+      ]
+    },
+    {
+      "website": "Marriott",
+      "date": "2018-11-30",
+      "description": "500 million Marriott customer records were stolen.",
+      "affected_accounts": 500000000,
+      "data_exposed": [
+        "Names",
+        "Emails",
+        "Credit card details"
+      ]
+    },
+    {
+      "website": "Steam",
+      "date": "2021-09-20",
+      "description": "Database containing user credentials leaked on dark web.",
+      "affected_accounts": 4500000,
+      "data_exposed": [
+        "Usernames",
+        "Passwords",
+        "Email addresses"
+      ]
+    },
+    {
+      "website": "Yahoo Japan",
+      "date": "2013-05-17",
+      "description": "22 million login credentials exposed.",
+      "affected_accounts": 22000000
+    },
+    {
+      "website": "Uber",
+      "date": "2022-09-15",
+      "description": "A hacker gained access to Uber's internal systems.",
+      "affected_accounts": "Unknown",
+      "data_exposed": [
+        "Internal security reports",
+        "User details"
+      ]
+    },
+    {
+      "website": "Snapchat",
+      "date": "2013-12-31",
+      "description": "4.6 million Snapchat user details leaked online.",
+      "affected_accounts": 4600000,
+      "data_exposed": [
+        "Usernames",
+        "Phone numbers"
+      ]
+    },
+    {
+      "website": "Sony PlayStation Network",
+      "date": "2011-04-20",
+      "description": "77 million accounts compromised, leading to a month-long outage.",
+      "affected_accounts": 77000000,
+      "data_exposed": [
+        "Names",
+        "Emails",
+        "Credit card data"
+      ]
+    },
+    {
+      "website": "Ashley Madison",
+      "date": "2015-07-20",
+      "description": "32 million accounts leaked, exposing sensitive user data.",
+      "affected_accounts": 32000000,
+      "data_exposed": [
+        "Usernames",
+        "Credit card details",
+        "Personal preferences"
+      ]
+    },
+    {
+      "website": "Weibo",
+      "date": "2020-03-19",
+      "description": "538 million Weibo accounts sold on the dark web.",
+      "affected_accounts": 538000000,
+      "data_exposed": [
+        "User IDs",
+        "Phone numbers"
+      ]
+    }
+  ],
+  "count": 10,
+  "page": 2
+}
+
+{
+  "results": [
+    {
+      "website": "Tumblr",
+      "date": "2013-02-01",
+      "description": "65 million Tumblr passwords exposed in a breach.",
+      "affected_accounts": 65000000,
+      "hashing_algorithm": "SHA-1 (salted)"
+    },
+    {
+      "website": "Coincheck",
+      "date": "2018-01-26",
+      "description": "Hackers stole $534 million worth of cryptocurrency.",
+      "affected_accounts": "N/A",
+      "data_exposed": [
+        "Crypto wallet details",
+        "User transactions"
+      ]
+    },
+    {
+      "website": "CafePress",
+      "date": "2019-08-05",
+      "description": "23 million accounts exposed due to a security breach.",
+      "affected_accounts": 23000000,
+      "data_exposed": [
+        "Email addresses",
+        "Passwords"
+      ]
+    },
+    {
+      "website": "Strava",
+      "date": "2018-01-27",
+      "description": "Military personnel movements exposed through fitness tracking data.",
+      "data_exposed": [
+        "GPS locations",
+        "User activity logs"
+      ]
+    },
+    {
+      "website": "Ticketfly",
+      "date": "2018-05-31",
+      "description": "Data breach exposed personal information of users.",
+      "affected_accounts": 27000000,
+      "data_exposed": [
+        "Names",
+        "Email addresses",
+        "Phone numbers"
+      ]
+    },
+    {
+      "website": "Quora",
+      "date": "2018-12-03",
+      "description": "100 million Quora users' data was compromised.",
+      "affected_accounts": 100000000,
+      "data_exposed": [
+        "Usernames",
+        "Emails",
+        "Encrypted passwords"
+      ]
+    },
+    {
+      "website": "Wattpad",
+      "date": "2020-06-27",
+      "description": "268 million Wattpad user accounts were leaked.",
+      "affected_accounts": 268000000,
+      "data_exposed": [
+        "Email addresses",
+        "Hashed passwords"
+      ]
+    },
+    {
+      "website": "MapMyFitness",
+      "date": "2018-02-12",
+      "description": "150 million accounts exposed due to Under Armour data breach.",
+      "affected_accounts": 150000000,
+      "data_exposed": [
+        "Usernames",
+        "Email addresses",
+        "Hashed passwords"
+      ]
+    },
+    {
+      "website": "Home Depot",
+      "date": "2014-09-02",
+      "description": "Payment card data from 56 million customers compromised.",
+      "affected_accounts": 56000000,
+      "data_exposed": [
+        "Credit card numbers",
+        "Billing addresses"
+      ]
+    },
+    {
+      "website": "British Airways",
+      "date": "2018-09-07",
+      "description": "380,000 transactions compromised due to Magecart attack.",
+      "affected_accounts": 380000,
+      "data_exposed": [
+        "Credit card details",
+        "Personal information"
+      ]
+    }
+  ],
+  "count": 10,
+  "page": 3
+}
+
+{
+  "results": [
+    {
+      "website": "Joomla",
+      "date": "2016-09-27",
+      "description": "A security breach exposed 2.7 million Joomla accounts.",
+      "affected_accounts": 2700000,
+      "data_exposed": [
+        "Usernames",
+        "Hashed passwords",
+        "Email addresses"
+      ]
+    },
+    {
+      "website": "Newegg",
+      "date": "2018-08-14",
+      "description": "A Magecart attack stole customer payment details.",
+      "affected_accounts": "Unknown",
+      "data_exposed": [
+        "Credit card numbers",
+        "Billing addresses"
+      ]
+    },
+    {
+      "website": "Last.fm",
+      "date": "2012-06-07",
+      "description": "43 million Last.fm user passwords leaked online.",
+      "affected_accounts": 43000000,
+      "hashing_algorithm": "MD5 (unsalted)"
+    },
+    {
+      "website": "Dubsmash",
+      "date": "2019-02-11",
+      "description": "162 million user accounts leaked in a credential stuffing attack.",
+      "affected_accounts": 162000000,
+      "data_exposed": [
+        "Usernames",
+        "Email addresses",
+        "Hashed passwords"
+      ]
+    },
+    {
+      "website": "Animoto",
+      "date": "2018-07-10",
+      "description": "23 million user records compromised in a data breach.",
+      "affected_accounts": 23000000,
+      "data_exposed": [
+        "Names",
+        "Emails",
+        "Encrypted passwords"
+      ]
+    },
+    {
+      "website": "MyFitnessPal",
+      "date": "2018-02-25",
+      "description": "150 million accounts exposed due to a security breach.",
+      "affected_accounts": 150000000,
+      "data_exposed": [
+        "Usernames",
+        "Email addresses",
+        "Hashed passwords"
+      ]
+    },
+    {
+      "website": "Fiverr",
+      "date": "2014-06-15",
+      "description": "Hackers leaked user login credentials.",
+      "affected_accounts": 1600000,
+      "data_exposed": [
+        "Usernames",
+        "Passwords"
+      ]
+    },
+    {
+      "website": "Kickstarter",
+      "date": "2014-02-15",
+      "description": "User data was accessed during a breach.",
+      "affected_accounts": 5100000,
+      "data_exposed": [
+        "Usernames",
+        "Email addresses",
+        "Encrypted passwords"
+      ]
+    },
+    {
+      "website": "Patreon",
+      "date": "2015-09-30",
+      "description": "15GB of user data leaked, exposing personal details.",
+      "affected_accounts": 2300000,
+      "data_exposed": [
+        "Usernames",
+        "Email addresses",
+        "Donation history"
+      ]
+    },
+    {
+      "website": "Edmodo",
+      "date": "2017-05-10",
+      "description": "77 million user accounts leaked and sold on the dark web.",
+      "affected_accounts": 77000000,
+      "data_exposed": [
+        "Email addresses",
+        "Hashed passwords"
+      ]
+    }
+  ],
+  "count": 10,
+  "page": 4
+}
+
+{
+  "results": [
+    {
+      "website": "Dailymotion",
+      "date": "2016-10-20",
+      "description": "A breach exposed user login details.",
+      "affected_accounts": 85000000,
+      "data_exposed": [
+        "Usernames",
+        "Email addresses",
+        "Hashed passwords"
+      ]
+    },
+    {
+      "website": "Baidu",
+      "date": "2019-06-10",
+      "description": "A security flaw exposed personal information of millions.",
+      "affected_accounts": 600000000,
+      "data_exposed": [
+        "Names",
+        "Phone numbers"
+      ]
+    },
+    {
+      "website": "Apollo",
+      "date": "2018-07-23",
+      "description": "A marketing database containing millions of records was leaked.",
+      "affected_accounts": 200000000,
+      "data_exposed": [
+        "Names",
+        "Email addresses",
+        "Company details"
+      ]
+    }
+  ],
+  "count": 3,
+  "page": 5
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KnowYourCyber | Database</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header> <!-- Header content here -->
+        <div class="header-content">
+            <h1>KnowYourCyber 🛡️</h1>
+            <nav>
+                <ul> <!-- Updated active class to Database -->
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="leaks.html" class="active">Database</a></li>
+                    <li><a href="contact.html">Emergency</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="leaks-main"> <!-- Main content here -->
+        <section style="text-align: center; margin-bottom: 2rem;">
+            <h2>Data Breach Catalogue</h2>
+            <p>Search our internal records for compromised data. <br><small><em>Note: Database access may experience delays due to high traffic.</em></small></p>
+        </section>
+
+        <section class="controls">
+            <input type="text" id="searchInput" placeholder="Connecting to secure database..." disabled>
+        </section>
+
+        <section class="data-container"> <!-- Data display area -->
+            
+            <div id="loadingIndicator" class="loading-spinner hidden"> <!-- Loading indicator -->
+                <div class="spinner"></div>
+                <p id="loadingText">Accessing Records...</p>
+            </div>
+
+            <div id="errorDisplay" class="error-message hidden"> <!-- Error message display -->
+                <h3>⚠️ Connection Failed</h3>
+                <p id="errorText">Unable to retrieve data.</p>
+                <button id="retryBtn" class="retry-button">Try Again</button>
+            </div>
+            
+            <div id="leakList" class="leak-grid"> ,<!-- Data entries will be populated here -->
+                </div>
+        </section>
+        
+        <section class="pagination"> <!-- Pagination controls -->
+            <button id="prevPageBtn" disabled>&laquo; Previous</button>
+            <span id="currentPageDisplay">Page 1</span>
+            <button id="nextPageBtn" disabled>Next &raquo;</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 KnowYourCyber. Database provided for educational purposes.</p>
+    </footer>
+
+    <script src="script.js"></script> <!-- Link to external JavaScript file -->
+</body>
+</html>
